@@ -1,9 +1,9 @@
 from flask import Flask, render_template, request, redirect, session
+import os
 import sqlite3
 
 app = Flask(__name__)
-app.secret_key = "findit_secret_key_2026"
-
+app.secret_key = os.environ.get("SECRET_KEY")
 
 # Database connection
 def get_db_connection():
@@ -250,7 +250,8 @@ def admin_login():
         username = request.form["username"]
         password = request.form["password"]
 
-        if username == "admin" and password == "findit123":
+        if (username == os.environ.get("ADMIN_USERNAME")
+    and password == os.environ.get("ADMIN_PASSWORD")):
 
             session["admin_logged_in"] = True
 
@@ -428,6 +429,10 @@ def credits():
 
 
 # Run application
+create_table()
+
 if __name__ == "__main__":
-    create_table()
     app.run(debug=True)
+
+
+    
