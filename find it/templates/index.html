@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FindIt - Lost & Found Portal</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>FindIt</h2>
+        <a href="/">Home</a>
+        <a href="/view-reports">View Reports</a>
+        <a href="/admin-login">Admin Login</a>
+        <a href="/track-claim" class="btn">Track Claim</a>
+    </div>
+
+    <div class="hero animated-hero">
+    
+        <h1>FindIt</h1>
+
+        <h2>Lost Something? Find It Here!</h2>
+
+        <p>
+            Welcome to College Lost & Found Portal.
+            Report lost items or help someone find their belongings.
+        </p>
+
+        <div class="buttons">
+
+            <a href="/report-lost" class="btn">
+                Report Lost Item
+            </a>
+
+            <a href="/report-found" class="btn">
+                Report Found Item
+            </a>
+
+            <a href="/view-reports" class="btn">
+                View All Reports
+            </a>
+            <a href="/search" class="btn">Search Items</a>
+
+<div class="stats">
+
+    <div class="stat-card">
+        <h2>{{ lost_count }}</h2>
+        <p>Lost Items</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>{{ found_count }}</h2>
+        <p>Found Items</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>{{ claim_count }}</h2>
+        <p>Claim Requests</p>
+    </div>
+
+</div>
+
+
+        </div>
+
+    </div>
+
+   <footer>
+    <p>FindIt - College Lost & Found Portal</p>
+    <p>
+        Helping people reconnect with their belongings.
+    </p>
+    <a href="/credits">About Us | Credits</a>
+</footer>
+
+</body>
+</html>

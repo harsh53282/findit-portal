@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FindIt - Search Items</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>FindIt</h2>
+        <a href="/">Home</a>
+        <a href="/view-reports">View Reports</a>
+    </div>
+
+    <div class="hero">
+
+        <h1>Search Items</h1>
+
+        <form action="/search" method="POST">
+            <input type="text" name="keyword"
+                   placeholder="Enter item name..."
+                   value="{{ keyword }}" required>
+
+            <button type="submit" class="btn">Search</button>
+        </form>
+
+        <h2>Search Results</h2>
+
+        {% if results %}
+            {% for item in results %}
+                <div class="report">
+                    <h3>{{ item['item_name'] }}</h3>
+                    <p>Status: {{ item['status'] }}</p>
+                    <p>Category: {{ item['category'] }}</p>
+                    <p>Location: {{ item['location'] }}</p>
+                    <p>Date: {{ item['date'] }}</p>
+                    <p>Description: {{ item['description'] }}</p>
+                </div>
+            {% endfor %}
+
+        {% elif keyword %}
+            <p>No matching items found.</p>
+        {% endif %}
+
+    </div>
+
+</body>
+</html>

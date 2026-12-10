@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FindIt - View Reports</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>FindIt - All Reports</h1>
+
+    <h2>Lost Items</h2>
+
+    {% if lost_items %}
+        {% for item in lost_items %}
+            <div class="report">
+                <h3>{{ item['item_name'] }}</h3>
+                <p>Category: {{ item['category'] }}</p>
+                <p>Location: {{ item['location'] }}</p>
+                <p>Date: {{ item['date'] }}</p>
+                <p>Description: {{ item['description'] }}</p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No lost items reported.</p>
+    {% endif %}
+
+    <hr>
+
+    <h2>Found Items</h2>
+
+    {% if found_items %}
+        {% for item in found_items %}
+            <div class="report">
+                <h3>{{ item['item_name'] }}</h3>
+                <p>Category: {{ item['category'] }}</p>
+                <p>Location: {{ item['location'] }}</p>
+                <p>Date: {{ item['date'] }}</p>
+                <p>Description: {{ item['description'] }}</p>
+                <a href="/claim-item" class="btn">
+    Claim This Item
+</a>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No found items reported.</p>
+    {% endif %}
+
+    <br>
+    <a href="/">Back to Home</a>
+
+</body>
+</html>

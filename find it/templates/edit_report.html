@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Report - FindIt</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>FindIt Admin</h2>
+        <a href="/admin-dashboard">Dashboard</a>
+        <a href="/admin-logout">Logout</a>
+    </div>
+
+    <div class="form-card">
+
+        <h2>Edit Item Report</h2>
+
+        <form method="POST">
+
+            <label>Item Name</label>
+            <input type="text" name="item_name"
+                   value="{{ item['item_name'] }}" required>
+
+            <label>Category</label>
+            <input type="text" name="category"
+                   value="{{ item['category'] }}" required>
+
+            <label>Location</label>
+            <input type="text" name="location"
+                   value="{{ item['location'] }}" required>
+
+            <label>Date</label>
+            <input type="date" name="date"
+                   value="{{ item['date'] }}" required>
+
+            <label>Description</label>
+            <textarea name="description" required>{{ item['description'] }}</textarea>
+
+            <button type="submit" class="btn">Update Report</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

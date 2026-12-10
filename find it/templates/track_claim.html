@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Track Claim - FindIt</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="form-card">
+        <h2>Track Your Claim</h2>
+        <p>Enter your registered email to check claim status.</p>
+
+        <form method="POST">
+            <label>Email Address</label>
+            <input type="email" name="email" required>
+
+            <button type="submit" class="btn">Check Status</button>
+        </form>
+
+        {% if claims %}
+            <h3>Your Claim Requests</h3>
+
+            {% for claim in claims %}
+                <div class="report">
+                    <h3>{{ claim['item_name'] }}</h3>
+                    <p>Student: {{ claim['student_name'] }}</p>
+                    <p>Status: <strong>{{ claim['status'] }}</strong></p>
+                </div>
+            {% endfor %}
+
+        {% elif request.method == 'POST' %}
+            <p>No claim requests found for this email.</p>
+        {% endif %}
+    </div>
+
+</body>
+</html>

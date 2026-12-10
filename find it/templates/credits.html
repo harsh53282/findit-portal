@@ -1,0 +1,479 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | FindIt</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f6fa;
+            color: #263247;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: #1d3557;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .navbar h2 {
+            font-size: 26px;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        .navbar a:hover {
+            color: #a9c7ed;
+        }
+
+        /* Hero */
+        .hero {
+            background: #1d3557;
+            color: white;
+            text-align: center;
+            padding: 85px 20px;
+        }
+
+        .hero .tag {
+            color: #b8d3f2;
+            font-size: 13px;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+            color: #dce5f0;
+            font-size: 16px;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 65px 25px;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-heading h2 {
+            color: #1d3557;
+            font-size: 29px;
+            margin-bottom: 12px;
+        }
+
+        .section-heading p {
+            color: #777;
+            line-height: 1.7;
+        }
+
+        /* Mission */
+        .mission {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 22px rgba(0,0,0,0.05);
+            text-align: center;
+            margin-bottom: 65px;
+        }
+
+        .mission h2 {
+            color: #1d3557;
+            margin-bottom: 18px;
+        }
+
+        .mission p {
+            color: #606b7b;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        /* Feature Cards */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            margin-bottom: 70px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px 22px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .feature-card .number {
+            color: #4776a8;
+            font-size: 25px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: #1d3557;
+            margin-bottom: 12px;
+        }
+
+        .feature-card p {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* Developer */
+        .developer {
+            background: white;
+            padding: 45px 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 22px rgba(0,0,0,0.05);
+            margin-bottom: 65px;
+        }
+
+        .developer-icon {
+            width: 85px;
+            height: 85px;
+            background: #e6edf6;
+            color: #1d3557;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+
+        .developer h2 {
+            color: #1d3557;
+            margin-bottom: 12px;
+        }
+
+        .developer h3 {
+            font-size: 21px;
+            color: #334e70;
+            margin-bottom: 12px;
+        }
+
+        .developer p {
+            color: #777;
+            line-height: 1.7;
+        }
+
+        /* Technologies */
+        .tech {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 13px;
+            margin-bottom: 65px;
+        }
+
+        .tech span {
+            background: white;
+            border: 1px solid #dce3ec;
+            color: #1d3557;
+            padding: 13px 23px;
+            border-radius: 7px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Footer */
+        footer {
+            background: #1d3557;
+            color: white;
+            text-align: center;
+            padding: 28px 15px;
+        }
+
+        footer p {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #dce5f0;
+        }
+
+        .back-btn {
+            display: inline-block;
+            background: #1d3557;
+            color: white;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 7px;
+            margin-top: 25px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #34577e;
+        }
+
+        @media(max-width: 700px) {
+            .navbar {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .navbar a {
+                margin: 5px;
+                display: inline-block;
+            }
+
+            .hero {
+                padding: 60px 20px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .mission {
+                padding: 28px 20px;
+            }
+        }
+
+.developer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    background: #f4f6fa;
+    border: 1px solid #dce3ec;
+    border-radius: 8px;
+    color: #1d3557;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.social-link:hover {
+    background: #e6edf6;
+    transform: translateY(-3px);
+}
+
+.social-link span {
+    font-size: 20px;
+}
+
+@media(max-width: 600px) {
+    .developer-links {
+        flex-direction: column;
+    }
+
+    .social-link {
+        width: 100%;
+        justify-content: center;
+        overflow-wrap: anywhere;
+    }
+}
+ 
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>FindIt</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/view-reports">View Reports</a>
+            <a href="/admin-login">Admin Login</a>
+            <a href="/track-claim">Track Claim</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <p class="tag">ABOUT FINDIT</p>
+
+        <h1>Helping Lost Things<br>Find Their Way Home.</h1>
+
+        <p>
+            A simple and accessible platform designed to connect
+            people with their lost belongings and help return
+            found items to their rightful owners.
+        </p>
+    </section>
+
+    <div class="container">
+
+        <!-- Mission -->
+        <section class="mission">
+            <h2>Our Purpose</h2>
+
+            <p>
+                At FindIt, we believe that losing something valuable
+                should not mean losing it forever. Our purpose is to
+                make it easier for people to report lost belongings,
+                share information about found items and reconnect
+                owners with their possessions.
+
+                We aim to create a helpful community where everyone
+                can contribute towards returning lost belongings
+                to the people who own them.
+            </p>
+        </section>
+
+        <!-- How It Helps -->
+        <div class="section-heading">
+            <h2>How FindIt Helps</h2>
+            <p>Making the lost and found process simple and convenient.</p>
+        </div>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <div class="number">01</div>
+                <h3>Report Lost Items</h3>
+                <p>
+                    Users can report their lost belongings
+                    and share important details to help
+                    others identify them.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="number">02</div>
+                <h3>Report Found Items</h3>
+                <p>
+                    People who find an item can share its
+                    details so that its rightful owner
+                    can locate it.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="number">03</div>
+                <h3>Reconnect Owners</h3>
+                <p>
+                    Search and claim features help users
+                    find relevant reports and request
+                    their belongings back.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Developer -->
+        <div class="section-heading">
+            <h2>Meet the Developer</h2>
+            <p>The person behind the development of FindIt.</p>
+        </div>
+
+       
+<section class="developer">
+
+    <div class="developer-icon">H</div>
+
+    <h2>Project Developer</h2>
+
+    <h3>Harsh Vardhan Singh Naruka</h3>
+
+    <p>
+        Designed and developed with the goal
+        of making lost and found services
+        easier and more accessible.
+    </p>
+
+    <div class="developer-links">
+
+        <a href="https://www.instagram.com/harshh.__exe/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-link">
+            <span>◎</span>
+            @harshh.__exe
+        </a>
+
+        <a href="mailto:singhh53282@gmail.com"
+           class="social-link">
+            <span>✉</span>
+            singhh53282@gmail.com
+        </a>
+
+    </div>
+
+</section>
+
+
+        <!-- Technology -->
+        <div class="section-heading">
+            <h2>Technology Behind FindIt</h2>
+            <p>Tools and technologies used to build this platform.</p>
+        </div>
+
+        <div class="tech">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>SQLite</span>
+        </div>
+
+        <center>
+            <a href="/" class="back-btn">Back to Homepage</a>
+        </center>
+
+    </div>
+
+    <footer>
+        <p>FindIt - Lost & Found Portal</p>
+        <p>Helping people reconnect with their belongings.</p>
+        <p>© 2026 FindIt. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

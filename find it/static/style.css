@@ -1,0 +1,544 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1e293b;
+}
+
+/* Navigation */
+.navbar {
+    background: #172554;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar h2 {
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+.navbar a:hover {
+    color: #93c5fd;
+}
+
+/* Homepage */
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 52px;
+    color: #1e40af;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #1e40af;
+    color: white;
+    padding: 13px 24px;
+    text-decoration: none;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #172554;
+    transform: translateY(-2px);
+}
+
+/* Forms */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 90%;
+    max-width: 400px;
+    padding: 14px;
+    margin: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Report Cards */
+.report {
+    background: white;
+    padding: 22px;
+    margin: 18px auto;
+    max-width: 650px;
+    text-align: left;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    border: 1px solid #e2e8f0;
+}
+
+.report h3 {
+    color: #1e40af;
+    margin-bottom: 12px;
+}
+
+.report p {
+    margin: 7px 0;
+    color: #475569;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #172554;
+    color: white;
+    margin-top: 40px;
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.hero {
+    flex: 1;
+}
+.hero {
+    flex: 1;
+}
+
+footer {
+    margin-top: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar a {
+        margin: 8px;
+    }
+
+    .hero {
+        padding: 55px 15px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .btn {
+        width: 90%;
+        max-width: 300px;
+    }
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 65px;
+}
+
+.stat-card {
+    background: white;
+    width: 200px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    border: 1px solid #e2e8f0;
+}
+
+.stat-card h2 {
+    font-size: 35px;
+    color: #1e40af;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    .stats {
+        gap: 12px;
+    }
+
+    .stat-card {
+        width: 90%;
+        max-width: 300px;
+    }
+}
+
+/* Center Report Forms */
+.hero form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 500px;
+    margin: 25px auto;
+}
+
+.hero form input,
+.hero form textarea,
+.hero form select {
+    width: 100%;
+    max-width: 400px;
+    margin: 8px 0;
+}
+
+.hero form button {
+    margin-top: 15px;
+}
+
+.form-card {
+    background: white;
+    max-width: 550px;
+    width: 95%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.form-card form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    max-width: 100%;
+    margin: 10px 0;
+}
+
+.form-card button {
+    width: 100%;
+    margin-top: 15px;
+}
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.action-buttons .btn {
+    display: inline-block;
+    text-decoration: none;
+    margin: 0;
+}
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.action-buttons .btn {
+    margin: 0;
+    padding: 10px 20px;
+}   
+footer a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #b8d3f2;
+}
+
+/* =================================
+   FINDIT HOMEPAGE ANIMATED BACKGROUND
+================================= */
+
+.animated-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    max-width: 100%;
+    width: 100%;
+    min-height: 620px;
+    padding: 85px 20px;
+    background: linear-gradient(
+        -45deg,
+        #eff6ff,
+        #dbeafe,
+        #f5f7fb,
+        #e0e7ff
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 14s ease infinite;
+}
+
+/* Keep content above animation */
+
+.animated-hero > *:not(.particles):not(.glow) {
+    position: relative;
+    z-index: 2;
+}
+
+/* Moving gradient */
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Glowing background circles */
+
+.glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(65px);
+    opacity: 0.45;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.glow-one {
+    width: 280px;
+    height: 280px;
+    background: #60a5fa;
+    top: 5%;
+    left: 5%;
+    animation: floatOne 9s ease-in-out infinite alternate;
+}
+
+.glow-two {
+    width: 320px;
+    height: 320px;
+    background: #818cf8;
+    bottom: 0;
+    right: 5%;
+    animation: floatTwo 11s ease-in-out infinite alternate;
+}
+
+@keyframes floatOne {
+    from {
+        transform: translate(0, 0);
+    }
+    to {
+        transform: translate(100px, 50px);
+    }
+}
+
+@keyframes floatTwo {
+    from {
+        transform: translate(0, 0);
+    }
+    to {
+        transform: translate(-100px, -60px);
+    }
+}
+
+/* Floating particles */
+
+.particles {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle, #2563eb 2px, transparent 3px),
+        radial-gradient(circle, #60a5fa 2px, transparent 3px),
+        radial-gradient(circle, #818cf8 1.5px, transparent 3px);
+
+    background-size: 110px 110px, 160px 160px, 75px 75px;
+
+    background-position: 0 0, 40px 60px, 20px 30px;
+
+    animation: particleMove 25s linear infinite;
+}
+
+@keyframes particleMove {
+    from {
+        background-position:
+            0 0,
+            40px 60px,
+            20px 30px;
+    }
+
+    to {
+        background-position:
+            110px 220px,
+            -120px 220px,
+            95px 180px;
+    }
+}
+
+/* Keep text readable */
+
+.animated-hero h1,
+.animated-hero h2 {
+    position: relative;
+    z-index: 2;
+}
+
+.animated-hero p {
+    position: relative;
+    z-index: 2;
+}
+
+/* Respect reduced motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .animated-hero,
+    .glow,
+    .particles {
+        animation: none;
+    }
+}
+
+/* Restore original homepage button sizes */
+
+.animated-hero .buttons .btn {
+    width: auto;
+    max-width: none;
+    padding: 13px 24px;
+    font-size: 15px;
+    flex: 0 0 auto;
+}
+
+.animated-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    max-width: 1000px;
+    width: 100%;
+    min-height: 620px;
+}
+
+/* Full Homepage Particle Background */
+
+body {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Particles cover entire homepage */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(circle, #3b82f6 2px, transparent 3px),
+        radial-gradient(circle, #60a5fa 2px, transparent 3px),
+        radial-gradient(circle, #818cf8 1.5px, transparent 3px);
+
+    background-size: 110px 110px, 160px 160px, 75px 75px;
+
+    background-position: 0 0, 40px 60px, 20px 30px;
+
+    animation: fullParticleMove 25s linear infinite;
+}
+
+@keyframes fullParticleMove {
+    from {
+        background-position: 0 0, 40px 60px, 20px 30px;
+    }
+
+    to {
+        background-position: 110px 220px, -120px 220px, 95px 180px;
+    }
+}
+
+/* Remove old hero particle layer */
+
+.animated-hero .particles {
+    display: none;
+}
+

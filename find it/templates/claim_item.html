@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FindIt - Claim Item</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>FindIt</h2>
+        <a href="/">Home</a>
+        <a href="/view-reports">View Reports</a>
+    </div>
+
+    <div class="hero">
+
+        <h1>Claim Your Item</h1>
+
+        <p>Submit your details to request an item.</p>
+
+        <form action="/claim-item" method="POST">
+
+            <input type="text" name="student_name"
+                   placeholder="Student Name" required>
+            <br>
+
+            <input type="email" name="email"
+                   placeholder="Email Address" required>
+            <br>
+
+            <input type="tel" name="contact"
+                   placeholder="Contact Number" required>
+            <br>
+
+            <input type="text" name="item_name"
+                   placeholder="Item Name" required>
+            <br>
+
+            <textarea name="message"
+                      placeholder="Write your message"
+                      required></textarea>
+            <br>
+
+            <button type="submit" class="btn">
+                Submit Claim Request
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

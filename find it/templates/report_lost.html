@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FindIt - Report Lost Item</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>FindIt</h2>
+        <div>
+            <a href="/">Home</a>
+            <a href="/view-reports">View Reports</a>
+        </div>
+    </div>
+
+    <div class="hero">
+
+        <h1>Report Lost Item</h1>
+        <p>Enter details about the item you lost.</p>
+
+        <div class="form-card">
+
+            <form action="/report-lost" method="POST">
+
+                <input type="text" name="item_name"
+                placeholder="Item Name" required>
+
+                <select name="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Documents">Documents</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Books">Books</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <input type="text" name="location"
+                placeholder="Where did you lose it?" required>
+
+                <input type="date" name="date" required>
+
+                <textarea name="description"
+                placeholder="Describe the lost item"
+                required></textarea>
+
+                <button type="submit" class="btn">
+                    Submit Lost Report
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <footer>
+        FindIt - College Lost & Found Portal
+    </footer>
+
+</body>
+</html>
